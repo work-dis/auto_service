@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "title": "AG Auto Serwis - Car Service Olsztyn | Mechanical Service",
+    "description": "Professional car service AG Auto Serwis in Olsztyn. Mechanical service, warranty and post-warranty service. Tel: 609 901 945"
+  },
+  "nav": {
+    "services": "Services",
+    "about": "About Us",
+    "reviews": "Reviews",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "AG Auto Serwis",
+    "subtitle": "Your Trusted Partner in Car Service",
+    "description": "Professional vehicle service in Olsztyn. We offer comprehensive mechanical services, warranty and post-warranty service for cars and trucks.",
+    "cta": "Contact Us",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer a wide range of automotive services",
+    "items": {
+      "station": {
+        "title": "Car Service Station",
+        "description": "Comprehensive service for vehicles of all makes. Diagnostics, repairs and periodic inspections."
+      },
+      "mechanical": {
+        "title": "Mechanical Service",
+        "description": "Computer diagnostics and mechanical repairs. Engine, suspension, braking system and more."
+      },
+      "warranty": {
+        "title": "Warranty Service",
+        "description": "Service within the manufacturer's warranty. Maintain your vehicle's warranty."
+      },
+      "postWarranty": {
+        "title": "Post-Warranty Service",
+        "description": "Professional repairs after the warranty period. Competitive prices and high quality."
+      },
+      "cars": {
+        "title": "Passenger Cars",
+        "description": "Specialized passenger car service. All makes and models."
+      },
+      "trucks": {
+        "title": "Trucks",
+        "description": "Service for trucks and commercial vehicles. Professional equipment and experience."
+      }
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Get to Know AG Auto Serwis",
+    "description": "AG Auto Serwis is a family car service run by Andrzej Golański. We have been providing professional automotive services to the residents of Olsztyn and the surrounding area for years.",
+    "owner": "Owner",
+    "experience": "Years of Experience",
+    "satisfiedClients": "Satisfied Clients",
+    "values": {
+      "title": "Why Choose Us?",
+      "items": {
+        "professionalism": {
+          "title": "Professionalism",
+          "description": "Qualified mechanics with years of experience"
+        },
+        "quality": {
+          "title": "Quality",
+          "description": "We use only proven parts and materials"
+        },
+        "fairPrice": {
+          "title": "Fair Prices",
+          "description": "Competitive prices with no hidden costs"
+        },
+        "warranty": {
+          "title": "Warranty",
+          "description": "Warranty on all services performed"
+        }
+      }
+    }
+  },
+  "reviews": {
+    "title": "Client Reviews",
+    "subtitle": "What our clients say about us",
+    "readMore": "Read more on",
+    "items": [
+      {
+        "author": "John Kowalski",
+        "text": "Great workshop! Quick diagnosis and professional repair. I recommend it to everyone.",
+        "rating": 5,
+        "date": "2024-01-15"
+      },
+      {
+        "author": "Anna Nowak",
+        "text": "Honest mechanics, good prices. They fixed my car quickly and solidly.",
+        "rating": 5,
+        "date": "2024-02-20"
+      },
+      {
+        "author": "Peter Wiśniewski",
+        "text": "Best workshop in the area. Professional approach to the customer.",
+        "rating": 5,
+        "date": "2024-03-10"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch",
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "nip": "NIP",
+      "hours": "Opening Hours",
+      "hoursValue": "Mon-Fri: 8:00 AM - 6:00 PM"
+    },
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "An error occurred. Please try again."
+    },
+    "mapTitle": "How to Find Us"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

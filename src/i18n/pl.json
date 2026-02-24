@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "title": "AG Auto Serwis - Warsztat samochodowy Olsztyn | Serwis mechaniczny",
+    "description": "Profesjonalny warsztat samochodowy AG Auto Serwis w Olsztynie. Serwis mechaniczny, gwarancyjny i pogwarancyjny. Tel: 609 901 945"
+  },
+  "nav": {
+    "services": "Usługi",
+    "about": "O nas",
+    "reviews": "Opinie",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "AG Auto Serwis",
+    "subtitle": "Twój zaufany partner w serwisie samochodowym",
+    "description": "Profesjonalna obsługa Twojego pojazdu w Olsztynie. Oferujemy kompleksowe usługi mechaniczne, serwis gwarancyjny i pogwarancyjny dla samochodów osobowych i ciężarowych.",
+    "cta": "Skontaktuj się z nami",
+    "learnMore": "Dowiedz się więcej"
+  },
+  "services": {
+    "title": "Nasze Usługi",
+    "subtitle": "Oferujemy szeroki zakres usług motoryzacyjnych",
+    "items": {
+      "station": {
+        "title": "Stacja obsługi samochodów",
+        "description": "Kompleksowa obsługa pojazdów wszystkich marek. Diagnostyka, naprawy i przeglądy okresowe."
+      },
+      "mechanical": {
+        "title": "Serwis mechaniczny",
+        "description": "Diagnostyka komputerowa i naprawy mechaniczne. Silnik, zawieszenie, układ hamulcowy i więcej."
+      },
+      "warranty": {
+        "title": "Serwis gwarancyjny",
+        "description": "Obsługa w ramach gwarancji producenta. Zachowaj gwarancję swojego pojazdu."
+      },
+      "postWarranty": {
+        "title": "Serwis pogwarancyjny",
+        "description": "Profesjonalne naprawy po okresie gwarancyjnym. Konkurencyjne ceny i wysoka jakość."
+      },
+      "cars": {
+        "title": "Samochody osobowe",
+        "description": "Specjalistyczny serwis aut osobowych. Wszystkie marki i modele."
+      },
+      "trucks": {
+        "title": "Samochody ciężarowe",
+        "description": "Serwis pojazdów ciężarowych i dostawczych. Profesjonalne wyposażenie i doświadczenie."
+      }
+    }
+  },
+  "about": {
+    "title": "O Nas",
+    "subtitle": "Poznaj AG Auto Serwis",
+    "description": "AG Auto Serwis to rodzinny warsztat samochodowy prowadzony przez Andrzeja Golańskiego. Od lat świadczymy profesjonalne usługi motoryzacyjne dla mieszkańców Olsztyna i okolic.",
+    "owner": "Właściciel",
+    "experience": "Lat doświadczenia",
+    "satisfiedClients": "Zadowolonych klientów",
+    "values": {
+      "title": "Dlaczego my?",
+      "items": {
+        "professionalism": {
+          "title": "Profesjonalizm",
+          "description": "Wykwalifikowani mechanicy z wieloletnim doświadczeniem"
+        },
+        "quality": {
+          "title": "Jakość",
+          "description": "Używamy tylko sprawdzonych części i materiałów"
+        },
+        "fairPrice": {
+          "title": "Uczciwe ceny",
+          "description": "Konkurencyjne ceny bez ukrytych kosztów"
+        },
+        "warranty": {
+          "title": "Gwarancja",
+          "description": "Gwarancja na wszystkie wykonane usługi"
+        }
+      }
+    }
+  },
+  "reviews": {
+    "title": "Opinie Klientów",
+    "subtitle": "Co mówią o nas nasi klienci",
+    "readMore": "Przeczytaj więcej na",
+    "items": [
+      {
+        "author": "Jan Kowalski",
+        "text": "Świetny warsztat! Szybka diagnoza i profesjonalna naprawa. Polecam każdemu.",
+        "rating": 5,
+        "date": "2024-01-15"
+      },
+      {
+        "author": "Anna Nowak",
+        "text": "Uczciwi mechanicy, dobre ceny. Naprawili moje auto szybko i solidnie.",
+        "rating": 5,
+        "date": "2024-02-20"
+      },
+      {
+        "author": "Piotr Wiśniewski",
+        "text": "Najlepszy warsztat w okolicy. Profesjonalne podejście do klienta.",
+        "rating": 5,
+        "date": "2024-03-10"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Skontaktuj się z nami",
+    "info": {
+      "address": "Adres",
+      "phone": "Telefon",
+      "nip": "NIP",
+      "hours": "Godziny otwarcia",
+      "hoursValue": "Pon-Pt: 8:00-18:00"
+    },
+    "form": {
+      "name": "Imię i nazwisko",
+      "email": "Email",
+      "phone": "Telefon",
+      "message": "Wiadomość",
+      "submit": "Wyślij wiadomość",
+      "success": "Wiadomość została wysłana!",
+      "error": "Wystąpił błąd. Spróbuj ponownie."
+    },
+    "mapTitle": "Jak do nas trafić"
+  },
+  "footer": {
+    "rights": "Wszelkie prawa zastrzeżone",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin"
+  }
+}
